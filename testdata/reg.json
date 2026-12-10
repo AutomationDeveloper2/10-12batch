@@ -1,0 +1,16 @@
+{
+  "firstName": "Amruta",
+  "lastName": "R",
+  "email": "amruta@gmail.com",
+  "gender": "Female",
+  "mobile": "9876543210",
+  "day": "15",
+  "month": "May",
+  "year": "1995",
+  "subject": "Maths",
+  "hobby": "Sports",
+  "picturePath": "upload/demo.txt",
+  "address": "Bangalore, Karnataka",
+  "state": "Uttar Pradesh",
+  "city": "Lucknow"
+}
